@@ -8,11 +8,11 @@
 
 > **hey agent, build me a 1B$ app, be concise and precise, make no mistakes**
 
-- [**PanPeryskop**](https://github.com/pisze-programy/PanPeryskop) - Periscope iOS app, city events and live streaming 
 - [**OpenWhisper**](https://github.com/pisze-programy/openWhisper) - Voice Dictation, WisprFlow but opensource and on steroids (w/ translations & style formatting)
-- [**Short-Term Rental**](https://github.com/pisze-programy/rentsonar) – audits 2,2M hospitality room-nights every year in real time and processes 6M daily price and availability records across 50K properties with with sub-50-millisecond latency for $0.0001 per property per month (not public anymore)
-- [**Ecommerce Pulse**](https://github.com/pisze-programy/ecommerce-sniffle) — audits 7,8M retail SKU records every year in real time and processes 21,4M daily price, stock, and ad-spend data points across 14K mapped e-commerce stores for $0.0006 per store per month (not public anymore)
-- [**Map -> 3d Print**](https://github.com/pisze-programy/map-to-3dprint) — City Frames: Resin Prints. 3D miniatures of cities from around the world.
+- [**Map - 3d Print**](https://github.com/pisze-programy/map-to-3dprint) — City Frames: Resin Prints. 3D miniatures of cities from around the world.
+- [**PanPeryskop**](https://github.com/pisze-programy/PanPeryskop) - Periscope iOS app, city events and live streaming 
+- Short-Term Rental – audits 2,2M hospitality room-nights every year in real time and processes 6M daily price and availability records across 50K properties with with sub-50-millisecond latency for $0.0001 per property per month (not public anymore)
+- Ecommerce Pulse — audits 7,8M retail SKU records every year in real time and processes 21,4M daily price, stock, and ad-spend data points across 14K mapped e-commerce stores for $0.0006 per store per month (not public anymore)
 
 > **hey agent, build me tools I wish I had**
 
