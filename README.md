@@ -13,16 +13,6 @@
 - Short-Term Rental – audits 2,2M hospitality room-nights every year in real time and processes 6M daily price and availability records across 50K properties with with sub-50-millisecond latency for $0.0001 per property per month (not public anymore)
 - Ecommerce Pulse — audits 7,8M retail SKU records every year in real time and processes 21,4M daily price, stock, and ad-spend data points across 14K mapped e-commerce stores for $0.0006 per store per month (not public anymore)
 
-> **hey agent, build me tools I wish I had**
-
-- [**Parakeet STT**](https://github.com/pisze-programy/parakeet-coreml-ios) - STT library optimized for OpenWhisper
-- [**CF-Snitch**](https://github.com/pisze-programy/cf-snitch) - Headless email service for Cloudflare cron jobs
-- [**CapsAwake**](https://github.com/pisze-programy/CapsAwake) - macOS app, closed-lid keep-awake switch
-- [**Swimlanes**](https://github.com/pisze-programy/swimlanes) — quickly create text based sequence diagrams
-- [**Polymarket**](https://github.com/pisze-programy/polymarket-whales) - Prediction Market - Watch the wallets, paper trading
-- [**Article tldr web ext**](https://github.com/pisze-programy/tldr-webext) - Pretty smart tool - article highlights
-- [**code preview 2 image**](https://github.com/pisze-programy/code-preview-2-image) - x.com code preview generator with Apple styles
-
 
 > **hey agent, what does working in 2026 look like?**
 
