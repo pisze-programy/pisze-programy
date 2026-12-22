@@ -8,11 +8,9 @@
 
 > **hey agent, build me a 1B$ app, be concise and precise, make no mistakes**
 
-- [**OpenWhisper**](https://github.com/pisze-programy/openWhisper) - Voice Dictation, WisprFlow but opensource and on steroids (w/ translations & style formatting)
+- Short-Term Rental: Audits real estate nationwide by collecting daily forward-looking prices and occupancy data, executing 62.8M requests daily
+- E-commerce stores: Tracks 21.47M daily records across exact SKU stock/prices (estimating daily unit sales & revenue), Meta/TikTok ads and reviews, Instagram/YouTube metrics and social engagement – feeding anomaly detection and event-impact scoring
 - [**PanPeryskop**](https://github.com/pisze-programy/PanPeryskop) - Periscope iOS app, city events and live streaming 
-- Short-Term Rental – audits 2,2M hospitality room-nights every year in real time and processes 6M daily price and availability records across 50K properties with with sub-50-millisecond latency for $0.0001 per property per month (not public anymore)
-- Ecommerce Pulse — audits 7,8M retail SKU records every year in real time and processes 21,4M daily price, stock, and ad-spend data points across 14K mapped e-commerce stores for $0.0006 per store per month (not public anymore)
-
 
 > **hey agent, what does working in 2026 look like?**
 
