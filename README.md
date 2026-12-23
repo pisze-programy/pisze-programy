@@ -9,7 +9,7 @@
 > **hey agent, build me a 1B$ app, be concise and precise, make no mistakes**
 
 - Short-Term Rental: Audits real estate nationwide by collecting daily forward-looking prices and occupancy data, executing 62.8M requests daily
-- E-commerce stores: Tracks 21.47M daily records across exact SKU stock/prices (estimating daily unit sales & revenue), Meta/TikTok ads and reviews, Instagram/YouTube metrics and social engagement – feeding anomaly detection and event-impact scoring
+- E-commerce stores: Tracks 21.47M daily records across exact SKU stock/prices (estimating daily unit sales & revenue), Meta/TikTok ads and reviews, Instagram/YouTube metrics and social engagement
 - [**PanPeryskop**](https://github.com/pisze-programy/PanPeryskop) - Periscope iOS app, city events and live streaming 
 
 > **hey agent, what does working in 2026 look like?**
@@ -29,6 +29,10 @@
 > **What a time to be alive**"
 > 
 > DHH, 09/08/2026
+
+> **I have officially hit the "I cannot believe I use to program by hand" phase**
+> 
+> ThePrimeagen, 12/12/2026
 
 <div align="center">
   <a href="https://github.com/piszeprogramy">GitHub</a>
