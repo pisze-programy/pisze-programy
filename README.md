@@ -30,7 +30,7 @@
 > 
 > DHH, 09/08/2026
 
-> **I have officially hit the "I cannot believe I use to program by hand" phase**
+> I have officially hit the **"I cannot believe I use to program by hand"** phase
 > 
 > ThePrimeagen, 12/12/2026
 
